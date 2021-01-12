@@ -11,3 +11,4 @@
        * [setX(double)](https://github.com/Kauruck/CoastEngine-Core/wiki/Vector2_X#Setter)
        * [getY()](https://github.com/Kauruck/CoastEngine-Core/wiki/Vector2_Y#Getter)
        * [setY(double)](https://github.com/Kauruck/CoastEngine-Core/wiki/Vector2_Y#Setter)
+   * [Vector3](https://github.com/Kauruck/CoastEngine-Core/wiki/Vector3)
