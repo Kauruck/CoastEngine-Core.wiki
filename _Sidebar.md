@@ -1,4 +1,4 @@
-* Math
+* [Math](https://github.com/Kauruck/CoastEngine-Core/wiki/Math)
    * [Vector2](https://github.com/Kauruck/CoastEngine-Core/wiki/Vector2)
        * [new Vector2()](https://github.com/Kauruck/CoastEngine-Core/wiki/Vector2_Default)
        * [new Vector2(double,double)](https://github.com/Kauruck/CoastEngine-Core/wiki/Vector2_XY)
