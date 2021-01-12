@@ -1,6 +1,6 @@
 # new Vector3(Vector2 org)
 
-Creates a new vector3 with x and y set to org.x and org.y and z to 0.
+Creates a new vector3 from a vector2 with x and y set to org.x and org.y and z to 0.
 
 ## Usage
 ```java
