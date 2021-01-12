@@ -1,7 +1,7 @@
 # Input
 Class for handling inputs.
 
-In com.kauruck.CoastEngine.Core.Input
+In com.kauruck.CoastEngine.Core.Input.
 
 ## Methods
 ### Keyboard
