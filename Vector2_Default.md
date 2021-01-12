@@ -1,5 +1,5 @@
 # new Vector2()
-Returns a Vector2 with x and y set to 0
+Creates a new Vector2 with x and y set to 0
 
 ## Usage 
 ```java
