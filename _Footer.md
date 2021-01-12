@@ -1,1 +1,1 @@
-[Home](https://github.com/Kauruck/CoastEngine-Core/wiki/) | Components [Math](https://github.com/Kauruck/CoastEngine-Core/wiki/Math)
+[Home](https://github.com/Kauruck/CoastEngine-Core/wiki/) | Components: [Math](https://github.com/Kauruck/CoastEngine-Core/wiki/Math)
