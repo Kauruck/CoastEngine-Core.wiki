@@ -1,5 +1,5 @@
 # Vector class for 2d
-This class represents a vector.
+This class represents a vector in 2d space.
 
 The Vector points from 0|0 to a given position.
 
