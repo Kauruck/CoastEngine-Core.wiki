@@ -1,6 +1,8 @@
 # Vector class for 3d
 This class represents a vector in 3d space.
 
+In com.kauruck.CoastEngine.Core.Math.
+
 The Vector points from 0|0|0 to a given position.
 
 ## Constructors
